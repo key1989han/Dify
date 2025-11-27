@@ -202,7 +202,7 @@ vdb = [
     "clickhouse-connect~=0.7.16",
     "clickzetta-connector-python>=0.8.102",
     "couchbase~=4.3.0",
-    "elasticsearch==8.14.0",
+    "elasticsearch==9.2.0",
     "opensearch-py==2.4.0",
     "oracledb==3.3.0",
     "pgvecto-rs[sqlalchemy]~=0.2.1",
